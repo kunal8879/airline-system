@@ -1,0 +1,15 @@
+server:
+  port: 5002
+
+spring:
+  application:
+    name: airline-core-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/airline_db
+    username: postgres
+    password: 8879
+
+  jpa:
+    hibernate:
+      ddl-auto: update
